@@ -1,0 +1,7 @@
+{
+  "name": "EchoScribe",
+  "description": "A powerful speech-to-text application powered by Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
